@@ -1,14 +1,14 @@
 local VelarisUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Gato290/ui/refs/heads/main/main.lua"))()
 
 local Window = VelarisUI:Window({
-    Title = "Velaris UI", -- Main title displayed at the top of the window
-    Footer = "By Nexa", -- Footer text shown at the bottom
+    Title = "Vionix hub", -- Main title displayed at the top of the window
+    Footer = "By vynx_79", -- Footer text shown at the bottom
     Content = "Content",
     Color = "Default", -- UI theme color (Default or custom theme)
     Version = 1.0,
     ["Tab Width"] = 120, -- Width size of the tab section
     Image = "101833678008843", -- Window icon asset ID (replace with your own)
-    Configname = "Vilaris Ui", -- Configuration file name for saving settings
+    Configname = "Vionix ui", -- Configuration file name for saving settings
     Uitransparent = 0.15, -- UI transparency (0 = solid, 1 = fully transparent)
     ShowUser = true,
     Search = true,  
@@ -88,7 +88,7 @@ Sec.Badge:AddParagraph({
 Sec.Badge:AddParagraph({ 
     Title = "Example Badge New",
     Content = "This is New paragraph.\nUse \\n for new lines.",
-    Badge = "New",
+    Badge = "kocak",
 })
 
 Sec.Badge:AddParagraph({ 
